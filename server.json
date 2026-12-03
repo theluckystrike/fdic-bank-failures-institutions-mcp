@@ -3,7 +3,7 @@
   "name": "io.github.theluckystrike/fdic-bank-failures-institutions-mcp",
   "title": "FDIC Bank Failures and Institutions MCP",
   "description": "Live FDIC U.S. banks, Call Report financials, failed bank records, branches, and history.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "repository": {
     "url": "https://github.com/theluckystrike/fdic-bank-failures-institutions-mcp",
     "source": "github"
